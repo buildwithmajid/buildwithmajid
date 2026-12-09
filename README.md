@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://www.linkedin.com/in/muhammadabdulmajid4/"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=flat-square&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
-  <a href="https://mhmdabdulmajid19.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-0d1117?style=flat-square&logo=googlechrome&logoColor=38bdf8" alt="Portfolio" /></a>
+  <a href="https://adlmajid.my.id/"><img src="https://img.shields.io/badge/PORTFOLIO-0d1117?style=flat-square&logo=googlechrome&logoColor=38bdf8" alt="Portfolio" /></a>
   <a href="mailto:muhammadabdulmajid474@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0d1117?style=flat-square&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
 </div>
 
